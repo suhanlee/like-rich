@@ -1,0 +1,52 @@
+title = "like-rich secret scanning"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Intentional examples and schemas"
+paths = [
+  '''examples/.*''',
+  '''templates/.*''',
+]
+
+regexes = [
+  '''https://example\.com/.*''',
+  '''\$schema''',
+]
+
+[[rules]]
+id = "openai-api-key"
+description = "OpenAI API key"
+regex = '''sk-[A-Za-z0-9_-]{20,}'''
+keywords = ["sk-"]
+
+[[rules]]
+id = "anthropic-api-key"
+description = "Anthropic API key"
+regex = '''sk-ant-[A-Za-z0-9_-]{20,}'''
+keywords = ["sk-ant-"]
+
+[[rules]]
+id = "github-token"
+description = "GitHub token"
+regex = '''(ghp|gho|ghu|ghs|ghr|github_pat)_[A-Za-z0-9_]{20,}'''
+keywords = ["ghp_", "gho_", "github_pat_"]
+
+[[rules]]
+id = "slack-token"
+description = "Slack token"
+regex = '''xox[baprs]-[A-Za-z0-9-]{10,}'''
+keywords = ["xoxb-", "xoxp-", "xapp-"]
+
+[[rules]]
+id = "private-key"
+description = "Private key block"
+regex = '''-----BEGIN [A-Z ]*PRIVATE KEY-----'''
+keywords = ["BEGIN", "PRIVATE KEY"]
+
+[[rules]]
+id = "personal-email"
+description = "Personal email address"
+regex = '''[A-Za-z0-9._%+-]+@(gmail|naver|daum|kakao|icloud|me|outlook|hotmail)\.com'''
+keywords = ["@gmail.com", "@naver.com", "@icloud.com"]

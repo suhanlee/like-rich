@@ -1,0 +1,11 @@
+interface:
+  display_name: "Like Rich"
+  short_description: "Analyze stocks through great investor mental models."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/cover.svg"
+  brand_color: "#14213D"
+  default_prompt: "Use $like-rich to analyze investment candidates with great investor mental models and produce a sourced research report."
+policy:
+  allow_implicit_invocation: true
+dependencies:
+  tools: []

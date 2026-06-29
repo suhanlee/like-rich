@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Like Rich cover">
+  <rect width="1200" height="630" fill="#14213D"/>
+  <rect x="72" y="72" width="1056" height="486" rx="28" fill="#FFFFFF" opacity="0.08"/>
+  <path d="M150 430h900" stroke="#FCA311" stroke-width="18" stroke-linecap="round"/>
+  <path d="M 175 375 L 365 220 L 510 315 L 675 130 L 825 245 L 1015 95" fill="none" stroke="#E5E5E5" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150" y="165" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">Like Rich</text>
+  <text x="150" y="235" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#E5E5E5">Great investor mental models for evidence-based research</text>
+</svg>

@@ -1,0 +1,32 @@
+[
+  {
+    "ticker": "EXM",
+    "company": "Example Compounder Inc.",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "current_price": 100.0,
+    "intrinsic_value": 125.0,
+    "buy_below": 87.5,
+    "valuation_method": "owner-earnings DCF",
+    "valuation_confidence": "medium",
+    "model_tags": ["buffett-quality", "munger-inversion", "fisher-growth"],
+    "scores": {
+      "business_quality": 4.5,
+      "management_incentives": 4.0,
+      "financial_strength": 4.5,
+      "growth_runway": 4.0,
+      "valuation_downside": 3.5,
+      "catalyst_reflexivity": 3.0,
+      "evidence_quant": 4.0
+    },
+    "thesis": "Durable recurring revenue business with high returns on capital and a long reinvestment runway.",
+    "main_risk": "Valuation leaves limited margin of safety if growth slows.",
+    "sources": [
+      {
+        "name": "Example annual report",
+        "url": "https://example.com/annual-report",
+        "access_date": "2026-06-29"
+      }
+    ]
+  }
+]

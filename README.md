@@ -1,0 +1,77 @@
+# Like Rich Skill
+
+`like-rich` is a Codex and Claude skill for investment research. It screens, compares, values, and reports on investment candidates using style-inspired mental models from Warren Buffett, Charlie Munger, Bill Ackman, George Soros, Jim Rogers, Benjamin Graham, Philip Fisher, John Paulson, Jesse Livermore, and Jim Simons.
+
+This skill is for research support only. It does not provide personalized investment advice, trading signals, guarantees, or claims that any named investor would buy or sell a security.
+
+## What It Does
+
+- Builds ranked stock candidate lists with current price, fair or intrinsic value, buy-below price, upside/downside, score, thesis, and risk.
+- Applies primary, secondary, and opposing investor mental-model lenses.
+- Supports long-term compounder, deep value, special situation, macro/reflexive, trend/risk, and quant sanity-check analysis.
+- Produces structured investment research reports with evidence, assumptions, risks, and falsification triggers.
+- Supports English and Korean prompts.
+
+## Skill Structure
+
+```text
+like-rich-skill/
+├── SKILL.md
+├── agents/openai.yaml
+├── references/
+│   ├── great-investor-mental-models.md
+│   ├── investor-mental-models.md
+│   ├── evaluation-framework.md
+│   ├── valuation-playbooks.md
+│   ├── data-source-guide.md
+│   ├── report-writing-guide.md
+│   └── risk-red-flags.md
+├── scripts/
+│   ├── score_candidates.py
+│   ├── build_report_from_cards.py
+│   └── validate_sources.py
+├── templates/
+└── examples/
+```
+
+## Local Installation
+
+Codex:
+
+```bash
+ln -s /path/to/like-rich-skill ~/.codex/skills/like-rich
+```
+
+Claude:
+
+```bash
+ln -s /path/to/like-rich-skill ~/.claude/skills/like-rich
+```
+
+Restart Codex or Claude after installing.
+
+## Example Prompts
+
+```text
+$like-rich 한국 시장에서 저평가되어 있고 장기적으로 우상향할 수 있는 종목 20개를 골라줘.
+```
+
+```text
+$like-rich Analyze Samsung Electronics using Buffett, Graham, Soros, and Simons lenses.
+```
+
+## Validation
+
+Run the sample scoring and report checks:
+
+```bash
+./scripts/score_candidates.py examples/sample_company_cards.json --format markdown
+./scripts/build_report_from_cards.py examples/sample_company_cards.json --title "Sample Like Rich Report"
+./scripts/validate_sources.py examples/sample_company_cards.json
+```
+
+## Version
+
+Current version: `0.1.0.0`
+
+See [CHANGELOG.md](CHANGELOG.md).

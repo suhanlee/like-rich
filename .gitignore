@@ -1,0 +1,40 @@
+# Local security and gstack artifacts
+.gstack/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Build and release artifacts
+build/
+dist/
+*.zip
+*.tar.gz
+
+# Local generated reports
+*.local.md
+*.local.json
