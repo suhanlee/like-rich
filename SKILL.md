@@ -12,7 +12,8 @@ This skill is for research support only. Do not present outputs as personalized 
 ## Core Workflow
 
 1. Clarify scope only when needed. Otherwise use reasonable defaults.
-   - Default language: match the user's language, including Korean.
+   - Default language: English.
+   - Korean support: respond in Korean when the user writes in Korean or explicitly asks for Korean output. Keep Korean user-facing documentation in separate `docs/*_KO.md` pages, not side-by-side inside English pages.
    - Default markets: KRX, NYSE, Nasdaq, NYSE American, major ADRs, and liquid global large caps.
    - Default horizon: 3 to 10+ years unless the user asks for event-driven or trading analysis.
    - Default output: ranked candidate table plus short company-by-company notes.
@@ -30,6 +31,7 @@ This skill is for research support only. Do not present outputs as personalized 
    - For factor evidence, base rates, and anomaly checks: Simons.
    - Read `references/great-investor-mental-models.md` before any Top-N screen, full report, intrinsic-value analysis, or style-specific judgment.
    - Use `references/investor-mental-models.md` only as a quick routing index.
+   - For Korean user-facing explanations of the framework, read `docs/README_KO.md` and `docs/GREAT_INVESTOR_MENTAL_MODELS_KO.md` as separate localized pages.
 4. Score each candidate with the seven-axis framework.
    - Business quality and moat.
    - Management, incentives, and capital allocation.
@@ -89,6 +91,8 @@ Every Top-N or ranked candidate answer should include:
 - Red flags: `references/risk-red-flags.md`
 - Report template: `templates/research_report_template.md`
 - Company card schema: `templates/company_card_schema.json`
+- Korean user guide: `docs/README_KO.md`
+- Korean mental-model guide: `docs/GREAT_INVESTOR_MENTAL_MODELS_KO.md`
 - Candidate scoring script: `scripts/score_candidates.py`
 - Report builder script: `scripts/build_report_from_cards.py`
 - Source validator: `scripts/validate_sources.py`

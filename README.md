@@ -4,6 +4,15 @@
 
 This skill is for research support only. It does not provide personalized investment advice, trading signals, guarantees, or claims that any named investor would buy or sell a security.
 
+## Languages
+
+English is the default documentation and output language. Korean is supported through separate localized pages instead of side-by-side bilingual text on the same page:
+
+- [Korean user guide](docs/README_KO.md)
+- [Korean mental-model guide](docs/GREAT_INVESTOR_MENTAL_MODELS_KO.md)
+
+When a user asks in Korean or explicitly requests Korean output, the skill should answer in Korean while keeping source citations, calculations, and uncertainty standards intact.
+
 ## What It Does
 
 - Builds ranked stock candidate lists with current price, fair or intrinsic value, buy-below price, upside/downside, score, thesis, and risk.
@@ -26,6 +35,9 @@ like-rich-skill/
 │   ├── data-source-guide.md
 │   ├── report-writing-guide.md
 │   └── risk-red-flags.md
+├── docs/
+│   ├── README_KO.md
+│   └── GREAT_INVESTOR_MENTAL_MODELS_KO.md
 ├── scripts/
 │   ├── score_candidates.py
 │   ├── build_report_from_cards.py
@@ -53,7 +65,7 @@ Restart Codex or Claude after installing.
 ## Example Prompts
 
 ```text
-$like-rich 한국 시장에서 저평가되어 있고 장기적으로 우상향할 수 있는 종목 20개를 골라줘.
+$like-rich Find 20 undervalued Korean stocks that may compound over the long term.
 ```
 
 ```text
@@ -72,6 +84,6 @@ Run the sample scoring and report checks:
 
 ## Version
 
-Current version: `0.1.0.0`
+Current version: `0.1.0.1`
 
 See [CHANGELOG.md](CHANGELOG.md).

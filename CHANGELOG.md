@@ -2,6 +2,17 @@
 
 All notable changes to Like Rich are documented in this file.
 
+## [0.1.0.1] - 2026-06-29
+
+### Added
+
+- Added separate Korean documentation pages for the user guide and investor mental-model guide.
+
+### Changed
+
+- Clarified that English is the default language and Korean support lives in separate localized pages.
+- Updated the skill instructions to load Korean guides only for Korean user-facing explanations.
+
 ## [0.1.0.0] - 2026-06-29
 
 ### Added
