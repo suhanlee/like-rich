@@ -9,6 +9,7 @@
 기본 문서는 영어입니다. 한국어 문서는 별도 페이지로 분리해 관리합니다. 같은 문서 안에 영어와 한국어를 병렬로 표기하지 않습니다.
 
 - 영어 기본 문서: [README.md](../README.md)
+- 한국어 설치 가이드: [INSTALL_KO.md](INSTALL_KO.md)
 - 영어 상세 멘탈 모델: [great-investor-mental-models.md](../references/great-investor-mental-models.md)
 - 한국어 멘탈 모델 가이드: [GREAT_INVESTOR_MENTAL_MODELS_KO.md](GREAT_INVESTOR_MENTAL_MODELS_KO.md)
 

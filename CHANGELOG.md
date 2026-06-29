@@ -2,6 +2,17 @@
 
 All notable changes to Like Rich are documented in this file.
 
+## [0.1.0.2] - 2026-06-29
+
+### Added
+
+- Added Claude Code and Codex installation guides based on the gstack quick-start style.
+- Added a separate Korean installation guide page.
+
+### Changed
+
+- Updated README installation flow with Claude Code, Codex, update, and local development install sections.
+
 ## [0.1.0.1] - 2026-06-29
 
 ### Added

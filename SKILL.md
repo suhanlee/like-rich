@@ -92,6 +92,8 @@ Every Top-N or ranked candidate answer should include:
 - Report template: `templates/research_report_template.md`
 - Company card schema: `templates/company_card_schema.json`
 - Korean user guide: `docs/README_KO.md`
+- Installation guide: `docs/INSTALL.md`
+- Korean installation guide: `docs/INSTALL_KO.md`
 - Korean mental-model guide: `docs/GREAT_INVESTOR_MENTAL_MODELS_KO.md`
 - Candidate scoring script: `scripts/score_candidates.py`
 - Report builder script: `scripts/build_report_from_cards.py`
